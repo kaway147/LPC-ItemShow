@@ -1,0 +1,25 @@
+name: LPC-ItemShow
+version: ${version}
+main: me.msls1441.lpcitemshow.LPCItemShow
+api-version: 1.20
+authors: [msls1441]
+depend: [LuckPerms]
+softdepend: [PlaceholderAPI]
+commands:
+  lpcitemshow:
+    description: 插件主命令
+    usage: "用法: /lpcitemshow reload"
+    aliases: [lpcis, lis]
+permissions:
+  lpcitemshow.use:
+    description: 允许在聊天中展示物品
+    default: true
+  lpcitemshow.admin:
+    description: 管理员权限
+    default: op
+  lpcitemshow.colorcodes:
+    description: 允许使用颜色代码
+    default: op
+  lpcitemshow.rgbcodes:
+    description: 允许使用RGB颜色代码
+    default: op
